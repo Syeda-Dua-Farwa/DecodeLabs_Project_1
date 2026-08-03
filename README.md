@@ -56,7 +56,7 @@ Smart-Rule-Based-AI-Chatbot/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Syeda-Dua-Farwa/Smart-Rule-Based-AI-Chatbot.git
+git clone https://github.com/Syeda-Dua-Farwa/DecodeLabs_Project_1.git
 ```
 
 2. Open the project folder.
