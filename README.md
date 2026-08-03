@@ -101,7 +101,7 @@ You can add screenshots of:
 
 ## Welcome Screen
 
-![Welsome](welcome.png)
+![Welcome](welcome.png)
 
 ## Voice Input
 
@@ -110,20 +110,19 @@ You can add screenshots of:
 ## Theme
 
 ![Theme](theme.png)
-
 ![Theme 2](theme2.png)
 
 ## Chat Interface
 
+
 ![Chat](chat.png)
 
 
-
 ## About Section
-![About](about.png)
 
-![About 2](about2.png)
 
+![About](about.png) 
+![About](about2.png)
 
 ---
 
